@@ -56,12 +56,13 @@ To set up your development environment, follow the steps below:
     ```
 
 ### Data Preprocessing
+
 To preprocess the datasets, run the following notebooks:
 
 #### :lungs: Lung Tumor CT (NSCLC)
   [source/preprocessing_NSCLC.ipynb](source/preprocessing_NSCLC.ipynb)
 
-#### :brain: Brain Tumor MRI (BraTS)    
+#### :brain: Brain Tumor MRI (BraTS)
   Preprocessing notebook is under construction and will be uploaded soon.
 
 ### Model Training
@@ -80,7 +81,7 @@ Before training the model, please download the SAM-Med3D checkpoint and place it
 To train the model on NSCLC CT data, run the following script:
 
   ```sh
-  ./scripts/run_train_RadiomicsRetireval_NSCLC_Img+Rad_withAPE.sh
+  ./scripts/run_train_RadiomicsRetrieval_NSCLC_Img+Rad_withAPE.sh
   ```
 
      
@@ -158,7 +159,7 @@ For non-`img` modes, the DB is forwarded through transtab once and cached at `<d
 
 
 ## Citation
-If you use this code for your research, please cite our papers.
+If you use this code for your research, please cite our paper.
 
 **BibTeX:**
 ```bibtex
